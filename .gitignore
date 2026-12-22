@@ -221,3 +221,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Terraform local files
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+*.tfvars
+*.tfvars.json
+.terraformrc
+terraform.rc
+crash.log
+
+# Credentials and environment
+.env
+.env.*
+.aws/
+*.pem
+
+# Generated datasets and reports
+data/
+reports/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
